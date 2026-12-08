@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Automation engineer by training, AI engineer by trade.</b><br>
-  Co-Founder & CTO at <a href="https://columbusearth.com">Columbus Earth</a> · Founder of <a href="https://el3mentslab.com">El3mentslab</a> · R&D Testing Engineer at CAF<br>
+  Co-Founder & CTO at <a href="https://columbusearth.com">Columbus Earth</a> · Founder of <a href="https://el3mentslab.com">El3mentslab</a><br>
   Madrid, Spain
 </p>
 
@@ -17,9 +17,16 @@
 
 ## What I do
 
-- **Columbus Earth**, Co-Founder & CTO. An applied AI lab building a thinking earth. I lead the technology behind **Elio**, our social super map. I joined in February 2026 as a Machine Learning & Data Engineer (geospatial AI on satellite data, Azure).
+- **Columbus Earth**, Co-Founder & CTO. An applied AI lab building a thinking earth. I lead the technology behind **Elio**, our social super map.
 - **El3mentslab**, Founder. A web development, automation and AI lab for real businesses.
+
+## Experience
+
 - **CAF**, R&D Testing Engineer. Testing and validation of ERTMS, Europe's rail traffic management system, and its Radio Block Centre (RBC).
+- **Columbus Earth**, Machine Learning & Data Engineer (2026). Geospatial AI on satellite data, data pipelines on Azure.
+
+## Education
+
 - **Universidad Politécnica de Madrid**, BEng in Industrial Electronics and Automation Engineering (2021–2026).
 
 ## Featured: Elio
