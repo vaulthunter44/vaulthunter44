@@ -33,13 +33,10 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Carretera Coche](https://github.com/vaulthunter44/sed-carretera-coche) | Driving game on a Nexys 4 DDR FPGA: steer a car along a road that scrolls down the 7-segment displays. Team of three, UPM. | VHDL |
-| El3mentslab web & CRM | The studio's website plus a private CRM for clients, pipeline and invoices. | Next.js, TypeScript, Supabase, Vercel |
+| [Columbus Earth](https://columbusearth.com) | Applied AI lab building a thinking earth: geospatial AI that turns map data into decisions. | Python, SQL, GIS, Azure |
+| Elio | The social super map for city and travel exploration, by Columbus Earth. Native iOS app and its backend. | Swift, TypeScript, Supabase, Google Cloud |
+| [El3mentslab](https://el3mentslab.com) | Web development, automation and AI lab: the studio's website plus a CRM for clients, pipeline and invoices. | Next.js, TypeScript, Supabase, Vercel |
 | Wildfire risk prediction (Bachelor's thesis) | Machine learning model that predicts forest fire risk in Spain from weather and geospatial data. | Python, ML/DL |
-| Flexible manufacturing plant | Layout, material flow and bottleneck analysis of a production plant, with the stations' control logic on Siemens PLCs. | FlexSim, TIA Portal |
-| Robotic arm | Arm driven by servos and feedback motors, programmed to assemble structures. | Arduino, C/C++ |
-| [Portfolio](https://github.com/vaulthunter44/portafolio) | My personal website. | Next.js |
-| [Gifs App](https://github.com/vaulthunter44/Gifs-App) | GIF search with the Giphy API. | Angular |
 
 ## Tech stack
 
