@@ -29,27 +29,12 @@
 
 - **Universidad Politécnica de Madrid**, BEng in Industrial Electronics and Automation Engineering (2021–2026).
 
-## Featured: Elio
-
-> The social super map for city and travel exploration: ask an AI where to go, save places in lists, and see what your friends love.
-
-A native iOS app and its backend, built from scratch since September 2026: **160+ merged pull requests and 1,100+ commits** across the app and the API. The code is private; here is what's in it.
-
-- **iOS app** in SwiftUI with Swift 6 strict concurrency, Mapbox maps, and sign-in with email, Apple and Google.
-- **Backend**: a TypeScript API on Google Cloud Run (Hono, Zod/OpenAPI, Sentry, Upstash) plus Supabase (Postgres with row-level security, Auth, Storage). The rules every client must follow live in the database as tested SQL migrations, so the coming Android app gets them for free.
-- **AI chat** that recommends real places with Gemini and keeps the whole conversation in mind, so follow-up questions just work.
-- **Import from TikTok and Instagram**: turn a video into places saved in your lists.
-- **Live events**, synced automatically from Ticketmaster, Fever and city agendas for Madrid, Paris, London, Tokyo and Washington DC.
-- **Our own places catalogue**, built on Overture Maps open data to depend less on paid map APIs.
-- **Draw to search**: draw an area on the map and search only inside it.
-
-## Other projects
+## Projects
 
 | Project | What it is | Stack |
 |---|---|---|
 | [Carretera Coche](https://github.com/vaulthunter44/sed-carretera-coche) | Driving game on a Nexys 4 DDR FPGA: steer a car along a road that scrolls down the 7-segment displays. Team of three, UPM. | VHDL |
 | El3mentslab web & CRM | The studio's website plus a private CRM for clients, pipeline and invoices. | Next.js, TypeScript, Supabase, Vercel |
-| Elio promo reel | A 30-second Instagram reel rendered from code, with real app footage. | Remotion, React |
 | Wildfire risk prediction (Bachelor's thesis) | Machine learning model that predicts forest fire risk in Spain from weather and geospatial data. | Python, ML/DL |
 | Flexible manufacturing plant | Layout, material flow and bottleneck analysis of a production plant, with the stations' control logic on Siemens PLCs. | FlexSim, TIA Portal |
 | Robotic arm | Arm driven by servos and feedback motors, programmed to assemble structures. | Arduino, C/C++ |
